@@ -5,7 +5,9 @@
 </h1>
 <h3 align="center">˚.⋆꒰১ An IT student from France! ໒꒱⋆.˚</h3>
 
-<img align="right" width="300" alt="Image" src="https://github.com/user-attachments/assets/bed435db-57cf-427b-8b9c-d9e26049b6aa" />
+
+<img align="right" width="300" alt="image" src="https://github.com/user-attachments/assets/638f9e2f-093d-4137-9e72-17b25bab8913" />
+
 
 - Mail : **iriademeyer@orange.fr**
 
