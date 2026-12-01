@@ -15,7 +15,7 @@
 
 - Second year computer science student at IUT Grand Ouest Normandie
 
-- My personal website (not finished) : <a href="https://m0mong4.github.io/My-website-for-Fun" target="blank">Click here!</a> (˶˃𐃷˂˶)
+- My links : <a href="https://iriademeyer.com/" target="blank">Click here!</a> (˶˃𐃷˂˶)
 
 - My portfolio website (not finished) : <a href="https://m0mong4.github.io/Portfolio" target="blank">Click here!</a> (๑ᵔ⤙ᵔ๑)
 
